@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <meta
+    name="description"
+    content="AI Podcast Studio is an educational podcast platform for learning artificial intelligence, machine learning, programming, and emerging technology."
+  />
+
+  <title>AI Podcast Studio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandDark: "#09090B",
+            brandCard: "#18181B",
+            brandYellow: "#FACC15",
+            brandPurple: "#7C3AED",
+            brandBlue: "#2563EB"
+          },
+
+          fontFamily: {
+            sans: ["Inter", "sans-serif"]
+          },
+
+          boxShadow: {
+            glow: "0 0 40px rgba(124, 58, 237, 0.25)"
+          }
+        }
+      }
+    };
+  </script>
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  />
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+</head>
+
+<body class="bg-brandDark font-sans text-white">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-brandDark/90 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+
+      <a
+        href="#home"
+        class="flex items-center gap-3"
+      >
+        <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-brandPurple to-brandBlue shadow-glow">
+          <span class="text-xl">🎙️</span>
+        </div>
+
+        <div>
+          <p class="text-lg font-extrabold tracking-tight">
+            AI Podcast
+          </p>
+
+          <p class="text-xs text-zinc-400">
+            Studio
+          </p>
+        </div>
+      </a>
+
+      <div class="hidden items-center gap-8 text-sm font-medium text-zinc-300 md:flex">
+        <a
+          href="#home"
+          class="transition hover:text-brandYellow"
+        >
+          Home
+        </a>
+
+        <a
+          href="#episodes"
+          class="transition hover:text-brandYellow"
+        >
+          Episodes
+        </a>
+
+        <a
+          href="#categories"
+          class="transition hover:text-brandYellow"
+        >
+          Categories
+        </a>
+
+        <a
+          href="#host"
+          class="transition hover:text-brandYellow"
+        >
+          Host
+        </a>
+
+        <a
+          href="#contact"
+          class="transition hover:text-brandYellow"
+        >
+          Contact
+        </a>
+      </div>
+
+      <a
+        href="#episodes"
+        class="rounded-full bg-brandYellow px-5 py-3 text-sm font-bold text-black transition hover:-translate-y-0.5 hover:bg-yellow-300"
+      >
+        Listen Now
+      </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section
+      id="home"
+      class="relative overflow-hidden"
+    >
+      <div class="absolute left-0 top-20 h-72 w-72 rounded-full bg-brandPurple/20 blur-3xl"></div>
+      <div class="absolute right-0 top-0 h-96 w-96 rounded-full bg-brandBlue/20 blur-3xl"></div>
+
+      <div class="relative mx-auto grid min-h-[88vh] max-w-7xl items-center gap-14 px-5 py-20 lg:grid-cols-2 lg:px-8">
+
+        <div>
+          <span class="inline-flex items-center gap-2 rounded-full border border-brandYellow/30 bg-brandYellow/10 px-4 py-2 text-sm font-semibold text-brandYellow">
+            <span class="h-2 w-2 rounded-full bg-brandYellow"></span>
+            New episodes every week
+          </span>
+
+          <h1 class="mt-7 max-w-3xl text-5xl font-extrabold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
+            Learn AI through
+            <span class="bg-gradient-to-r from-brandYellow via-purple-400 to-blue-400 bg-clip-text text-transparent">
+              engaging podcasts
+            </span>
+          </h1>
+
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-zinc-400">
+            Discover artificial intelligence, machine learning, programming,
+            cybersecurity and emerging technologies through simple,
+            beginner-friendly conversations.
+          </p>
+
+          <div class="mt-9 flex flex-col gap-4 sm:flex-row">
+            <a
+              href="#featured"
+              class="inline-flex items-center justify-center gap-3 rounded-full bg-brandYellow px-7 py-4 font-bold text-black transition hover:-translate-y-1 hover:bg-yellow-300"
+            >
+              <span>▶</span>
+              Play Featured Episode
+            </a>
+
+            <a
+              href="#episodes"
+              class="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/5 px-7 py-4 font-bold text-white transition hover:border-brandPurple hover:bg-white/10"
+            >
+              Browse Episodes
+            </a>
+          </div>
+
+          <div class="mt-10 flex flex-wrap gap-8">
+            <div>
+              <p class="text-3xl font-extrabold">25+</p>
+              <p class="mt-1 text-sm text-zinc-500">Episodes</p>
+            </div>
+
+            <div>
+              <p class="text-3xl font-extrabold">10K+</p>
+              <p class="mt-1 text-sm text-zinc-500">Listeners</p>
+            </div>
+
+            <div>
+              <p class="text-3xl font-extrabold">6</p>
+              <p class="mt-1 text-sm text-zinc-500">Tech Categories</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -inset-5 rounded-[3rem] bg-gradient-to-r from-brandPurple/30 to-brandBlue/30 blur-3xl"></div>
+
+          <div class="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-brandCard p-5 shadow-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1200&q=85"
+              alt="Professional podcast microphone in a recording studio"
+              class="h-[520px] w-full rounded-[2rem] object-cover"
+            />
+
+            <div class="absolute bottom-10 left-10 right-10 rounded-3xl border border-white/10 bg-black/70 p-5 backdrop-blur-xl">
+              <div class="flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-sm font-semibold text-brandYellow">
+                    Now Playing
+                  </p>
+
+                  <h2 class="mt-1 text-lg font-bold">
+                    Artificial Intelligence for Beginners
+                  </h2>
+                </div>
+
+                <button
+                  type="button"
+                  aria-label="Play episode"
+                  class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-brandYellow text-xl text-black transition hover:scale-105"
+                >
+                  ▶
+                </button>
+              </div>
+
+              <div class="mt-5 flex items-end gap-1">
+                <span class="h-3 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-7 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-5 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-10 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-6 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-12 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-8 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-4 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-9 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-6 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-11 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-5 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-8 w-1 rounded-full bg-brandPurple"></span>
+                <span class="h-3 w-1 rounded-full bg-brandPurple"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Featured Episode -->
+    <section
+      id="featured"
+      class="border-y border-white/10 bg-zinc-950 py-24"
+    >
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+
+        <div class="mb-12 max-w-2xl">
+          <p class="font-semibold uppercase tracking-[0.25em] text-brandYellow">
+            Featured episode
+          </p>
+
+          <h2 class="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
+            Start your AI learning journey
+          </h2>
+        </div>
+
+        <article class="grid overflow-hidden rounded-[2rem] border border-white/10 bg-brandCard lg:grid-cols-2">
+
+          <div class="min-h-[380px]">
+            <img
+              src="https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&w=1200&q=85"
+              alt="Podcast recording equipment"
+              class="h-full w-full object-cover"
+            />
+          </div>
+
+          <div class="flex flex-col justify-center p-8 sm:p-12">
+            <div class="flex flex-wrap gap-3">
+              <span class="rounded-full bg-brandPurple/15 px-4 py-2 text-sm font-semibold text-purple-300">
+                Artificial Intelligence
+              </span>
+
+              <span class="rounded-full bg-white/5 px-4 py-2 text-sm text-zinc-300">
+                32 minutes
+              </span>
+            </div>
+
+            <p class="mt-7 text-sm font-semibold text-brandYellow">
+              Episode 01
+            </p>
+
+            <h3 class="mt-3 text-3xl font-extrabold sm:text-4xl">
+              What Is Artificial Intelligence?
+            </h3>
+
+            <p class="mt-5 leading-8 text-zinc-400">
+              Explore the meaning of artificial intelligence, how AI systems
+              learn, where we use them every day and how beginners can start
+              building practical AI skills.
+            </p>
+
+            <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+              <button
+                type="button"
+                class="inline-flex items-center justify-center gap-3 rounded-full bg-brandYellow px-6 py-4 font-bold text-black transition hover:bg-yellow-300"
+              >
+                <span>▶</span>
+                Play Episode
+              </button>
+
+              <button
+                type="button"
+                class="rounded-full border border-white/15 px-6 py-4 font-bold transition hover:bg-white/5"
+              >
+                View Details
+              </button>
+            </div>
+          </div>
+
+        </article>
+      </div>
+    </section>
+
+    <!-- Latest Episodes -->
+    <section
+      id="episodes"
+      class="py-24"
+    >
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+
+        <div class="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+          <div>
+            <p class="font-semibold uppercase tracking-[0.25em] text-brandYellow">
+              Latest episodes
+            </p>
+
+            <h2 class="mt-4 text-4xl font-extrabold sm:text-5xl">
+              Explore the latest discussions
+            </h2>
+          </div>
+
+          <a
+            href="#"
+            class="font-semibold text-brandYellow hover:text-yellow-300"
+          >
+            View all episodes →
+          </a>
+        </div>
+
+        <div class="mt-12 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
+
+          <!-- Episode 1 -->
+          <article class="group overflow-hidden rounded-3xl border border-white/10 bg-brandCard transition hover:-translate-y-2 hover:border-brandPurple/60">
+            <div class="relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=900&q=85"
+                alt="Machine learning code on a computer"
+                class="h-64 w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+
+              <button
+                type="button"
+                aria-label="Play machine learning episode"
+                class="absolute bottom-5 right-5 flex h-12 w-12 items-center justify-center rounded-full bg-brandYellow text-black shadow-lg"
+              >
+                ▶
+              </button>
+            </div>
+
+            <div class="p-6">
+              <div class="flex items-center justify-between text-sm">
+                <span class="font-semibold text-purple-300">
+                  Machine Learning
+                </span>
+
+                <span class="text-zinc-500">
+                  28 min
+                </span>
+              </div>
+
+              <h3 class="mt-4 text-xl font-bold">
+                Machine Learning Explained Simply
+              </h3>
+
+              <p class="mt-3 leading-7 text-zinc-400">
+                Understand how computers learn from data without becoming
+                overwhelmed by complex technical terms.
+              </p>
+            </div>
+          </article>
+
+          <!-- Episode 2 -->
+          <article class="group overflow-hidden rounded-3xl border border-white/10 bg-brandCard transition hover:-translate-y-2 hover:border-brandPurple/60">
+            <div class="relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=85"
+                alt="Programming code on a laptop screen"
+                class="h-64 w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+
+              <button
+                type="button"
+                aria-label="Play programming episode"
+                class="absolute bottom-5 right-5 flex h-12 w-12 items-center justify-center rounded-full bg-brandYellow text-black shadow-lg"
+              >
+                ▶
+              </button>
+            </div>
+
+            <div class="p-6">
+              <div class="flex items-center justify-between text-sm">
+                <span class="font-semibold text-blue-300">
+                  Programming
+                </span>
+
+                <span class="text-zinc-500">
+                  36 min
+                </span>
+              </div>
+
+              <h3 class="mt-4 text-xl font-bold">
+                Python for Artificial Intelligence
+              </h3>
+
+              <p class="mt-3 leading-7 text-zinc-400">
+                Learn why Python is widely used for AI and how beginners can
+                start writing useful programs.
+              </p>
+            </div>
+          </article>
+
+          <!-- Episode 3 -->
+          <article class="group overflow-hidden rounded-3xl border border-white/10 bg-brandCard transition hover:-translate-y-2 hover:border-brandPurple/60">
+            <div class="relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=85"
+                alt="Cybersecurity screens"
+                class="h-64 w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+
+              <button
+                type="button"
+                aria-label="Play cybersecurity episode"
+                class="absolute bottom-5 right-5 flex h-12 w-12 items-center justify-center rounded-full bg-brandYellow text-black shadow-lg"
+              >
+                ▶
+              </button>
+            </div>
+
+            <div class="p-6">
+              <div class="flex items-center justify-between text-sm">
+                <span class="font-semibold text-emerald-300">
+                  Cybersecurity
+                </span>
+
+                <span class="text-zinc-500">
+                  41 min
+                </span>
+              </div>
+
+              <h3 class="mt-4 text-xl font-bold">
+                How AI Is Changing Cybersecurity
+              </h3>
+
+              <p class="mt-3 leading-7 text-zinc-400">
+                Discover how AI can detect threats, identify suspicious
+                behaviour and improve digital security.
+              </p>
+            </div>
+          </article>
+
+          <!-- Episode 4 -->
+          <article class="group overflow-hidden rounded-3xl border border-white/10 bg-brandCard transition hover:-translate-y-2 hover:border-brandPurple/60">
+            <div class="relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=900&q=85"
+                alt="Virtual reality and future technology"
+                class="h-64 w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+
+              <button
+                type="button"
+                aria-label="Play future technology episode"
+                class="absolute bottom-5 right-5 flex h-12 w-12 items-center justify-center rounded-full bg-brandYellow text-black shadow-lg"
+              >
+                ▶
+              </button>
+            </div>
+
+            <div class="p-6">
+              <div class="flex items-center justify-between text-sm">
+                <span class="font-semibold text-pink-300">
+                  Future Technology
+                </span>
+
+                <span class="text-zinc-500">
+                  30 min
+                </span>
+              </div>
+
+              <h3 class="mt-4 text-xl font-bold">
+                The Future of Artificial Intelligence
+              </h3>
+
+              <p class="mt-3 leading-7 text-zinc-400">
+                A practical discussion about the opportunities and challenges
+                AI may create in the coming years.
+              </p>
+            </div>
+          </article>
+
+          <!-- Episode 5 -->
+          <article class="group overflow-hidden rounded-3xl border border-white/10 bg-brandCard transition hover:-translate-y-2 hover:border-brandPurple/60">
+            <div class="relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?auto=format&fit=crop&w=900&q=85"
+                alt="Natural language processing concept"
+                class="h-64 w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+
+              <button
+                type="button"
+                aria-label="Play natural language processing episode"
+                class="absolute bottom-5 right-5 flex h-12 w-12 items-center justify-center rounded-full bg-brandYellow text-black shadow-lg"
+              >
+                ▶
+              </button>
+            </div>
+
+            <div class="p-6">
+              <div class="flex items-center justify-between text-sm">
+                <span class="font-semibold text-orange-300">
+                  NLP
+                </span>
+
+                <span class="text-zinc-500">
+                  34 min
+                </span>
+              </div>
+
+              <h3 class="mt-4 text-xl font-bold">
+                How Computers Understand Language
+              </h3>
+
+              <p class="mt-3 leading-7 text-zinc-400">
+                Explore natural language processing and how machines analyse,
+                understand and generate human language.
+              </p>
+            </div>
+          </article>
+
+          <!-- Episode 6 -->
+          <article class="group overflow-hidden rounded-3xl border border-white/10 bg-brandCard transition hover:-translate-y-2 hover:border-brandPurple/60">
+            <div class="relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85"
+                alt="Technology team discussion"
+                class="h-64 w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+
+              <button
+                type="button"
+                aria-label="Play technology careers episode"
+                class="absolute bottom-5 right-5 flex h-12 w-12 items-center justify-center rounded-full bg-brandYellow text-black shadow-lg"
+              >
+                ▶
+              </button>
+            </div>
+
+            <div class="p-6">
+              <div class="flex items-center justify-between text-sm">
+                <span class="font-semibold text-yellow-300">
+                  Tech Careers
+                </span>
+
+                <span class="text-zinc-500">
+                  38 min
+                </span>
+              </div>
+
+              <h3 class="mt-4 text-xl font-bold">
+                Building a Career in Artificial Intelligence
+              </h3>
+
+              <p class="mt-3 leading-7 text-zinc-400">
+                Learn the skills, tools and practical steps needed to begin an
+                AI-focused career.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section
+      id="categories"
+      class="border-y border-white/10 bg-zinc-950 py-24"
+    >
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="font-semibold uppercase tracking-[0.25em] text-brandYellow">
+            Categories
+          </p>
+
+          <h2 class="mt-4 text-4xl font-extrabold sm:text-5xl">
+            Find topics that interest you
+          </h2>
+
+          <p class="mt-5 leading-8 text-zinc-400">
+            Explore podcast discussions created for beginners, developers,
+            students and technology enthusiasts.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+          <a
+            href="#"
+            class="rounded-3xl border border-white/10 bg-brandCard p-7 transition hover:-translate-y-1 hover:border-purple-500"
+          >
+            <span class="text-4xl">🤖</span>
+            <h3 class="mt-5 text-xl font-bold">Artificial Intelligence</h3>
+            <p class="mt-2 text-zinc-400">8 episodes</p>
+          </a>
+
+          <a
+            href="#"
+            class="rounded-3xl border border-white/10 bg-brandCard p-7 transition hover:-translate-y-1 hover:border-blue-500"
+          >
+            <span class="text-4xl">🧠</span>
+            <h3 class="mt-5 text-xl font-bold">Machine Learning</h3>
+            <p class="mt-2 text-zinc-400">6 episodes</p>
+          </a>
+
+          <a
+            href="#"
+            class="rounded-3xl border border-white/10 bg-brandCard p-7 transition hover:-translate-y-1 hover:border-yellow-500"
+          >
+            <span class="text-4xl">💻</span>
+            <h3 class="mt-5 text-xl font-bold">Programming</h3>
+            <p class="mt-2 text-zinc-400">5 episodes</p>
+          </a>
+
+          <a
+            href="#"
+            class="rounded-3xl border border-white/10 bg-brandCard p-7 transition hover:-translate-y-1 hover:border-emerald-500"
+          >
+            <span class="text-4xl">🔐</span>
+            <h3 class="mt-5 text-xl font-bold">Cybersecurity</h3>
+            <p class="mt-2 text-zinc-400">4 episodes</p>
+          </a>
+
+          <a
+            href="#"
+            class="rounded-3xl border border-white/10 bg-brandCard p-7 transition hover:-translate-y-1 hover:border-pink-500"
+          >
+            <span class="text-4xl">🌐</span>
+            <h3 class="mt-5 text-xl font-bold">Web Development</h3>
+            <p class="mt-2 text-zinc-400">7 episodes</p>
+          </a>
+
+          <a
+            href="#"
+            class="rounded-3xl border border-white/10 bg-brandCard p-7 transition hover:-translate-y-1 hover:border-orange-500"
+          >
+            <span class="text-4xl">🚀</span>
+            <h3 class="mt-5 text-xl font-bold">Technology News</h3>
+            <p class="mt-2 text-zinc-400">10 episodes</p>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Listen -->
+    <section class="py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="font-semibold uppercase tracking-[0.25em] text-brandYellow">
+            Why listen?
+          </p>
+
+          <h2 class="mt-4 text-4xl font-extrabold sm:text-5xl">
+            Technology explained clearly
+          </h2>
+        </div>
+
+        <div class="mt-12 grid gap-7 md:grid-cols-3">
+
+          <article class="rounded-3xl border border-white/10 bg-brandCard p-8">
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-purple-500/15 text-2xl">
+              🎙️
+            </div>
+
+            <h3 class="mt-6 text-2xl font-bold">
+              Engaging Discussions
+            </h3>
+
+            <p class="mt-4 leading-7 text-zinc-400">
+              Learn through practical conversations and relatable examples
+              instead of complicated technical explanations.
+            </p>
+          </article>
+
+          <article class="rounded-3xl border border-white/10 bg-brandCard p-8">
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-500/15 text-2xl">
+              🤖
+            </div>
+
+            <h3 class="mt-6 text-2xl font-bold">
+              Useful AI Insights
+            </h3>
+
+            <p class="mt-4 leading-7 text-zinc-400">
+              Discover current AI concepts, tools and applications that can
+              improve your learning and career.
+            </p>
+          </article>
+
+          <article class="rounded-3xl border border-white/10 bg-brandCard p-8">
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-yellow-500/15 text-2xl">
+              📚
+            </div>
+
+            <h3 class="mt-6 text-2xl font-bold">
+              Beginner Friendly
+            </h3>
+
+            <p class="mt-4 leading-7 text-zinc-400">
+              Every episode is designed to help beginners understand technology
+              without requiring previous experience.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Host -->
+    <section
+      id="host"
+      class="border-y border-white/10 bg-zinc-950 py-24"
+    >
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:px-8">
+
+        <div class="relative">
+          <div class="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-r from-brandPurple/25 to-brandBlue/25 blur-2xl"></div>
+
+          <img
+            src="./images/damilarre.JPEG"
+            alt="Podcast host"
+            class="relative h-[520px] w-full rounded-[2rem] object-cover"
+          />
+        </div>
+
+        <div>
+          <p class="font-semibold uppercase tracking-[0.25em] text-brandYellow">
+            Meet the host
+          </p>
+
+          <h2 class="mt-4 text-4xl font-extrabold sm:text-5xl">
+            Damilare Daniels
+          </h2>
+
+          <p class="mt-3 text-lg font-semibold text-purple-300">
+            Software Developer • AI Educator • Podcast Host
+          </p>
+
+          <p class="mt-6 leading-8 text-zinc-400">
+            Damilare creates simple and practical technology content for
+            beginners. Through AI Podcast Studio, he explores artificial
+            intelligence, programming, web development and digital innovation
+            in an easy-to-understand format.
+          </p>
+
+          <p class="mt-5 leading-8 text-zinc-400">
+            The goal is to make technology education more accessible and help
+            listeners develop useful digital skills.
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a
+              href="#"
+              class="rounded-full border border-white/15 px-5 py-3 font-semibold transition hover:border-brandYellow hover:text-brandYellow"
+            >
+              LinkedIn
+            </a>
+
+            <a
+              href="https://github.com/Dresaint"
+              class="rounded-full border border-white/15 px-5 py-3 font-semibold transition hover:border-brandYellow hover:text-brandYellow"
+            >
+              GitHub
+            </a>
+
+            <a
+              href="#contact"
+              class="rounded-full border border-white/15 px-5 py-3 font-semibold transition hover:border-brandYellow hover:text-brandYellow"
+            >
+              Contact
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="font-semibold uppercase tracking-[0.25em] text-brandYellow">
+            Listener feedback
+          </p>
+
+          <h2 class="mt-4 text-4xl font-extrabold sm:text-5xl">
+            What listeners are saying
+          </h2>
+        </div>
+
+        <div class="mt-12 grid gap-7 md:grid-cols-3">
+
+          <article class="rounded-3xl border border-white/10 bg-brandCard p-8">
+            <p class="text-brandYellow">★★★★★</p>
+
+            <p class="mt-5 leading-8 text-zinc-300">
+              “The explanations are clear and practical. I finally understand
+              the difference between AI and machine learning.”
+            </p>
+
+            <div class="mt-7">
+              <p class="font-bold">Amaka O.</p>
+              <p class="text-sm text-zinc-500">Student</p>
+            </div>
+          </article>
+
+          <article class="rounded-3xl border border-white/10 bg-brandCard p-8">
+            <p class="text-brandYellow">★★★★★</p>
+
+            <p class="mt-5 leading-8 text-zinc-300">
+              “A very useful podcast for anyone beginning a career in
+              technology. The episodes are easy to follow.”
+            </p>
+
+            <div class="mt-7">
+              <p class="font-bold">Michael T.</p>
+              <p class="text-sm text-zinc-500">Frontend Developer</p>
+            </div>
+          </article>
+
+          <article class="rounded-3xl border border-white/10 bg-brandCard p-8">
+            <p class="text-brandYellow">★★★★★</p>
+
+            <p class="mt-5 leading-8 text-zinc-300">
+              “I enjoy the simple examples and the way every episode connects
+              AI concepts with real-life situations.”
+            </p>
+
+            <div class="mt-7">
+              <p class="font-bold">Chidera N.</p>
+              <p class="text-sm text-zinc-500">Technology Enthusiast</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section
+      id="contact"
+      class="px-5 pb-24 lg:px-8"
+    >
+      <div class="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-gradient-to-r from-brandPurple to-brandBlue px-6 py-16 text-center sm:px-12">
+
+        <div class="absolute left-0 top-0 h-52 w-52 rounded-full bg-white/10 blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 h-52 w-52 rounded-full bg-brandYellow/20 blur-3xl"></div>
+
+        <div class="relative mx-auto max-w-3xl">
+          <p class="font-semibold uppercase tracking-[0.25em] text-yellow-200">
+            Stay updated
+          </p>
+
+          <h2 class="mt-4 text-4xl font-extrabold sm:text-5xl">
+            Get new episodes in your inbox
+          </h2>
+
+          <p class="mx-auto mt-5 max-w-2xl leading-8 text-blue-100">
+            Subscribe for new podcast episodes, beginner-friendly AI lessons
+            and practical technology resources.
+          </p>
+
+          <form class="mx-auto mt-8 flex max-w-2xl flex-col gap-3 sm:flex-row">
+            <label
+              for="email"
+              class="sr-only"
+            >
+              Email address
+            </label>
+
+            <input
+              id="email"
+              type="email"
+              placeholder="Enter your email address"
+              class="min-h-14 flex-1 rounded-full border border-white/20 bg-white px-6 text-black outline-none placeholder:text-zinc-500 focus:ring-4 focus:ring-white/30"
+            />
+
+            <button
+              type="submit"
+              class="min-h-14 rounded-full bg-brandYellow px-7 font-bold text-black transition hover:bg-yellow-300"
+            >
+              Subscribe
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-black py-12">
+    <div class="mx-auto max-w-7xl px-5 lg:px-8">
+
+      <div class="flex flex-col items-center justify-between gap-8 md:flex-row">
+
+        <a
+          href="#home"
+          class="flex items-center gap-3"
+        >
+          <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-brandPurple to-brandBlue">
+            🎙️
+          </div>
+
+          <div>
+            <p class="font-extrabold">AI Podcast Studio</p>
+            <p class="text-xs text-zinc-500">
+              Learn. Listen. Grow.
+            </p>
+          </div>
+        </a>
+
+        <div class="flex flex-wrap justify-center gap-6 text-sm text-zinc-400">
+          <a href="#home" class="hover:text-brandYellow">Home</a>
+          <a href="#episodes" class="hover:text-brandYellow">Episodes</a>
+          <a href="#categories" class="hover:text-brandYellow">Categories</a>
+          <a href="#host" class="hover:text-brandYellow">Host</a>
+          <a href="#contact" class="hover:text-brandYellow">Contact</a>
+        </div>
+
+        <div class="flex gap-4">
+            <a href=""></a>
+          <a
+            href="https://www.linkedin.com/in/damilare-daniels-7a1742389/"
+            aria-label="LinkedIn"
+            class="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 transition hover:border-brandYellow hover:text-brandYellow"
+          >
+            <i class="fa-brands fa-square-linkedin"></i>
+          </a>
+
+          <a
+            href="https://github.com/Dresaint"
+            aria-label="GitHub"
+            class="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 transition hover:border-brandYellow hover:text-brandYellow"
+          >
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+          <a
+            href="https://x.com/iamdreysaint"
+            aria-label="Twitter"
+            class="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 transition hover:border-brandYellow hover:text-brandYellow"
+          >
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="mt-10 border-t border-white/10 pt-8 text-center text-sm text-zinc-500">
+        <p>
+          © 2026 AI Podcast Studio. Designed and developed by Damilare Daniels.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
